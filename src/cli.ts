@@ -1,0 +1,1 @@
+console.log('eth-gas-profiler cli');
